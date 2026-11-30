@@ -129,28 +129,23 @@ footer { background:#0a1520; padding:64px 52px 40px; border-top:1px solid rgba(2
 
 </style>
 
-<script type="text/javascript">
-_linkedin_partner_id = "10387417";
-window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
-window._linkedin_data_partner_ids.push(_linkedin_partner_id);
-</script><script type="text/javascript">
-(function(l) {
-if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
-window.lintrk.q=[]}
-var s = document.getElementsByTagName("script")[0];
-var b = document.createElement("script");
-b.type = "text/javascript";b.async = true;
-b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
-s.parentNode.insertBefore(b, s);})(window.lintrk);
-</script>
 
+
+<link rel="stylesheet" href="/assets/site.css">
 </head>
 <body>
-<noscript>
-<img height="1" width="1" style="display:none;" alt="" src="https://px.ads.linkedin.com/collect/?pid=10387417&fmt=gif" />
-</noscript>
+<section id="cookie-banner" aria-label="Marketing cookies" hidden>
+  <div>With your permission, we use the LinkedIn Insight Tag to measure our advertising.
+    <a href="/#modal-privacy">Privacy Policy</a>
+  </div>
+  <div class="cookie-actions">
+    <button type="button" data-consent="declined">Decline</button>
+    <button type="button" data-consent="accepted">Accept marketing cookies</button>
+  </div>
+</section>
 
-<div class="mobile-drawer" id="mobileDrawer">
+
+<div class="mobile-drawer" id="mobileDrawer" aria-label="Mobile navigation" inert>
   <button class="drawer-close" id="drawerClose" aria-label="Close menu">✕</button>
   <nav class="drawer-nav">
     <a href="../index.html">The Audit</a>
@@ -185,7 +180,7 @@ s.parentNode.insertBefore(b, s);})(window.lintrk);
     <li><a href="../index.html#sec-faq-anchor">FAQ</a></li>
     <li><a href="../index.html#contact" class="nav-btn">Get a Proposal</a></li>
   </ul>
-  <button class="nav-hamburger" id="navToggle" aria-label="Open menu">
+  <button class="nav-hamburger" id="navToggle" aria-controls="mobileDrawer" aria-expanded="false" aria-label="Open menu">
     <span></span><span></span><span></span>
   </button>
 </nav>
@@ -277,22 +272,15 @@ s.parentNode.insertBefore(b, s);})(window.lintrk);
   <div class="foot-bottom">
     <span class="foot-copy">© 2025 Marque &amp; Key · hello@marqueandkey.com · marqueandkey.com</span>
     <div class="foot-legal">
-      <a href="../index.html#modal-privacy">Privacy Policy</a>
-      <a href="../index.html#modal-terms">Terms of Service</a>
+      <button type="button" id="cookie-settings">Cookie settings</button>
+      <a href="/#modal-privacy">Privacy Policy</a>
+      <a href="/#modal-terms">Terms of Service</a>
     </div>
   </div>
 </footer>
 
-<script>
-const navToggle = document.getElementById('navToggle');
-const mobileDrawer = document.getElementById('mobileDrawer');
-const drawerOverlay = document.getElementById('drawerOverlay');
-const drawerClose = document.getElementById('drawerClose');
-function openMenu() { mobileDrawer.classList.add('open'); drawerOverlay.classList.add('open'); document.body.style.overflow = 'hidden'; }
-function closeMenu() { mobileDrawer.classList.remove('open'); drawerOverlay.classList.remove('open'); document.body.style.overflow = ''; }
-navToggle.addEventListener('click', openMenu);
-drawerClose.addEventListener('click', closeMenu);
-drawerOverlay.addEventListener('click', closeMenu);
-</script>
+
+<script src="/assets/navigation.js" defer></script>
+<script src="/assets/consent.js" defer></script>
 </body>
 </html>
