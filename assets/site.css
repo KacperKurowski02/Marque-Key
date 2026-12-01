@@ -53,3 +53,14 @@
     scroll-behavior: auto !important;
   }
 }
+
+/* ── przełącznik języka ─────────────────────────────── */
+.nav-lang { display: flex; align-items: center; gap: 6px; margin-left: 18px;
+  font-family: var(--sans); font-size: .68rem; letter-spacing: .12em; }
+.nav-lang a, .nav-lang-on { padding: 4px 7px; text-decoration: none; }
+.nav-lang-on { color: var(--gold); border: 1px solid var(--gold); }
+.nav-lang a { color: rgba(255,255,255,.62); border: 1px solid transparent; }
+.nav-lang a:hover, .nav-lang a:focus-visible { color: #fff; border-color: rgba(255,255,255,.4); }
+@media (max-width: 1200px) { #navbar .nav-lang { display: none; } }
+.drawer-nav a.drawer-lang { margin-top: 18px; border-top: 1px solid rgba(255,255,255,.18);
+  padding-top: 18px; color: var(--gold); }
